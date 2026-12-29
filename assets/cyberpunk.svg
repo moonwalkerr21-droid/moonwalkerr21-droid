@@ -1,0 +1,485 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="420"
+     viewBox="0 0 800 420">
+
+  <defs>
+    <pattern id="grid"
+             width="20" height="20"
+             patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20"
+            fill="none"
+            stroke="#15232D"
+            stroke-width="0.5"/>
+    </pattern>
+
+    <pattern id="scanlines"
+             width="4" height="4"
+             patternUnits="userSpaceOnUse">
+      <rect width="4" height="1"
+            fill="#FFFFFF" opacity="0.025"/>
+    </pattern>
+  </defs>
+
+  <style>
+    text {
+      font-family: 'Courier New', monospace;
+      font-weight: bold;
+    }
+
+    .status {
+      animation: pulse 2s infinite;
+    }
+
+    .glitch {
+      animation: glitch 5s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    @keyframes glitch {
+      0%, 90%, 100% { transform: translateX(0); }
+      92% { transform: translateX(-3px); }
+      94% { transform: translateX(3px); }
+      96% { transform: translateX(-1px); }
+    }
+  </style>
+
+  <rect width="800" height="420"
+        fill="#090D13"/>
+
+  <rect width="800" height="420"
+        fill="url(#grid)"/>
+
+  <!-- HEADER -->
+
+  <path d="M20 45V20H240
+           M560 20H780V45"
+        fill="none"
+        stroke="#FCEE09"
+        stroke-width="2"/>
+
+  <circle class="status"
+          cx="307" cy="27" r="4"
+          fill="#00F0FF"/>
+
+  <text x="400" y="31"
+        fill="#00F0FF" font-size="11"
+        letter-spacing="3"
+        text-anchor="middle">
+    SYSTEM ONLINE
+  </text>
+
+  <text class="glitch"
+        x="403" y="78"
+        fill="#FF3158" opacity="0.5"
+        font-size="43" font-style="italic"
+        text-anchor="middle">
+    MOONWALKER
+  </text>
+
+  <text x="400" y="76"
+        fill="#FCEE09"
+        font-size="43" font-style="italic"
+        text-anchor="middle">
+    MOONWALKER
+  </text>
+
+  <text x="400" y="101"
+        fill="#00F0FF" font-size="12"
+        letter-spacing="3"
+        text-anchor="middle">
+    .NET // DESKTOP // AI
+  </text>
+
+  <!-- TELEMETRY PANEL -->
+
+  <path d="M20 125H390L410 145
+           V380H40L20 360Z"
+        fill="#10151C"
+        stroke="#FCEE09"/>
+
+  <path d="M20 125H140L130 131H20Z"
+        fill="#FCEE09"/>
+
+  <text x="45" y="153"
+        fill="#FCEE09" font-size="15">
+    01 // GITHUB TELEMETRY
+  </text>
+
+  <path d="M45 165H385"
+        stroke="#514E17"/>
+
+  
+  <text x="45" y="194"
+        fill="#00F0FF" font-size="13">
+    STARS
+  </text>
+  <text x="385" y="194"
+        fill="#FCEE09" font-size="15"
+        text-anchor="end">
+    0
+  </text>
+
+  <text x="45" y="224"
+        fill="#00F0FF" font-size="13">
+    COMMITS / YEAR
+  </text>
+  <text x="385" y="224"
+        fill="#FCEE09" font-size="15"
+        text-anchor="end">
+    34
+  </text>
+
+  <text x="45" y="254"
+        fill="#00F0FF" font-size="13">
+    PULL REQUESTS
+  </text>
+  <text x="385" y="254"
+        fill="#FCEE09" font-size="15"
+        text-anchor="end">
+    4
+  </text>
+
+  <text x="45" y="284"
+        fill="#00F0FF" font-size="13">
+    ISSUES
+  </text>
+  <text x="385" y="284"
+        fill="#FCEE09" font-size="15"
+        text-anchor="end">
+    0
+  </text>
+
+  <text x="45" y="314"
+        fill="#00F0FF" font-size="13">
+    REPOSITORIES
+  </text>
+  <text x="385" y="314"
+        fill="#FCEE09" font-size="15"
+        text-anchor="end">
+    2
+  </text>
+
+  <text x="45" y="344"
+        fill="#00F0FF" font-size="13">
+    FOLLOWERS
+  </text>
+  <text x="385" y="344"
+        fill="#FCEE09" font-size="15"
+        text-anchor="end">
+    0
+  </text>
+
+
+  <!-- LANGUAGE PANEL -->
+
+  <path d="M430 125H760L780 145
+           V380H450L430 360Z"
+        fill="#10151C"
+        stroke="#00F0FF"/>
+
+  <path d="M430 125H550L540 131H430Z"
+        fill="#00F0FF"/>
+
+  <text x="455" y="153"
+        fill="#FCEE09" font-size="15">
+    02 // LANGUAGE DATA
+  </text>
+
+  <path d="M455 165H755"
+        stroke="#23545D"/>
+
+  
+      <text x="455" y="188"
+            fill="#00F0FF" font-size="13">
+        C#
+      </text>
+      <text x="730" y="188"
+            fill="#FCEE09" font-size="13"
+            text-anchor="end">
+        97.0%
+      </text>
+      
+        <rect x="455"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="466"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="477"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="488"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="499"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="510"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="521"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="532"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="543"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="554"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="565"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="576"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="587"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="598"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="609"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="620"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="631"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="642"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="653"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="664"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="675"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="686"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="697"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="708"
+              y="198"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="719"
+              y="198"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+    
+      <text x="455" y="236"
+            fill="#00F0FF" font-size="13">
+        JAVASCRIPT
+      </text>
+      <text x="730" y="236"
+            fill="#FCEE09" font-size="13"
+            text-anchor="end">
+        3.0%
+      </text>
+      
+        <rect x="455"
+              y="246"
+              width="8" height="10"
+              fill="#FCEE09"/>
+      
+        <rect x="466"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="477"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="488"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="499"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="510"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="521"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="532"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="543"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="554"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="565"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="576"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="587"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="598"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="609"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="620"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="631"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="642"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="653"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="664"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="675"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="686"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="697"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="708"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+        <rect x="719"
+              y="246"
+              width="8" height="10"
+              fill="#26343D"/>
+      
+    
+
+  <!-- FOOTER -->
+
+  <text x="20" y="404"
+        fill="#647985" font-size="10">
+    NETRUNNER INTERFACE // V1.0
+  </text>
+
+  <text x="780" y="404"
+        fill="#FF3158" font-size="10"
+        text-anchor="end">
+    STATUS: OPERATIONAL
+  </text>
+
+  <rect width="800" height="420"
+        fill="url(#scanlines)"/>
+
+</svg>
