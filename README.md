@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=moonwalkerr21-droid&show_icons=true&theme=tokyonight&locale=ru&hide_border=false&border_radius=12" />
+  <img src="https://github-stats-extended.vercel.app/api?username=moonwalkerr21-droid&show_icons=true&theme=tokyonight&locale=ru&border_radius=12" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonwalkerr21-droid&layout=compact&theme=tokyonight&locale=ru&border_radius=12" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=moonwalkerr21-droid&layout=compact&theme=tokyonight&locale=ru&border_radius=12" />
 </p>
 
 <p align="center">
