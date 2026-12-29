@@ -130,7 +130,7 @@
   <text x="385" y="224"
         fill="#FCEE09" font-size="15"
         text-anchor="end">
-    34
+    35
   </text>
 
   <text x="45" y="254"
@@ -467,11 +467,6 @@
     
 
   <!-- FOOTER -->
-
-  <text x="20" y="404"
-        fill="#647985" font-size="10">
-    NETRUNNER INTERFACE // V1.0
-  </text>
 
   <text x="780" y="404"
         fill="#FF3158" font-size="10"
