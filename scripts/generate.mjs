@@ -296,11 +296,6 @@ const svg = `
 
   <!-- FOOTER -->
 
-  <text x="20" y="404"
-        fill="${muted}" font-size="10">
-    NETRUNNER INTERFACE // V1.0
-  </text>
-
   <text x="780" y="404"
         fill="${red}" font-size="10"
         text-anchor="end">
