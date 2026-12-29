@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**moonwalkerr21-droid/moonwalkerr21-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Moonwalker</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  .NET Developer • Desktop Applications • AI
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,git,github,postgres,docker,rabbitmq&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=moonwalkerr21-droid&show_icons=true&theme=tokyonight&locale=ru&hide_border=false&border_radius=12" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moonwalkerr21-droid&layout=compact&theme=tokyonight&locale=ru&border_radius=12" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/moonwalkerr21-droid/moonwalkerr21-droid/output/github-contribution-grid-snake-dark.svg" />
+</p>
