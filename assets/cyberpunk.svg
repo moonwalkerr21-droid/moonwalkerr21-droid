@@ -120,7 +120,7 @@
   <text x="385" y="194"
         fill="#FCEE09" font-size="15"
         text-anchor="end">
-    2
+    3
   </text>
 
   <text x="45" y="224"
@@ -130,7 +130,7 @@
   <text x="385" y="224"
         fill="#FCEE09" font-size="15"
         text-anchor="end">
-    42
+    62
   </text>
 
   <text x="45" y="254"
@@ -140,7 +140,7 @@
   <text x="385" y="254"
         fill="#FCEE09" font-size="15"
         text-anchor="end">
-    7
+    9
   </text>
 
   <text x="45" y="284"
@@ -200,7 +200,7 @@
       <text x="730" y="188"
             fill="#FCEE09" font-size="13"
             text-anchor="end">
-        97.1%
+        98.4%
       </text>
       
         <rect x="455"
@@ -326,7 +326,7 @@
         <rect x="719"
               y="198"
               width="8" height="10"
-              fill="#26343D"/>
+              fill="#FCEE09"/>
       
     
       <text x="455" y="236"
@@ -336,13 +336,13 @@
       <text x="730" y="236"
             fill="#FCEE09" font-size="13"
             text-anchor="end">
-        2.9%
+        1.6%
       </text>
       
         <rect x="455"
               y="246"
               width="8" height="10"
-              fill="#FCEE09"/>
+              fill="#26343D"/>
       
         <rect x="466"
               y="246"
